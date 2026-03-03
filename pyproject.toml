@@ -1,0 +1,9 @@
+[project]
+name = "pidtuner"
+version = "0.1.0"
+description = "FRC PID Tuner — tune PID gains over NetworkTables"
+requires-python = ">=3.10"
+dependencies = [
+    "pyntcore",
+    "matplotlib",
+]
